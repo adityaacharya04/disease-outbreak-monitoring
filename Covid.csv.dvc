@@ -1,0 +1,5 @@
+outs:
+- md5: 3d5b184143a1b4c678b66dcfd5de6d43
+  size: 58451825
+  hash: md5
+  path: Covid.csv
